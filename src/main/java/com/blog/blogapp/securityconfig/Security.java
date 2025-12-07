@@ -21,7 +21,9 @@ public class Security {
             configuration.setAllowCredentials(true);
             return configuration;
         }));
-
+        http.formLogin(form->form.disable());
+        http.httpBasic(basic->basic.disable());
+//        http.authorizeHttpRequests(request->request.requestMatchers("/changeWebsite").hasAnyRole("admin"));
         http.csrf(csrf->csrf.disable());
 
 
