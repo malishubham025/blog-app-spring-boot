@@ -68,4 +68,14 @@ public class UserEntity {
         this.blogs.add(blog);
     }
 
+    public UserEntity(){
+
+    }
+
+    public UserEntity(String username,String password,List<GrantedAuthority>authorityList){
+        this.username=username;
+        this.password=password;
+        this.roles=authorityList;
+    }
+
 }
